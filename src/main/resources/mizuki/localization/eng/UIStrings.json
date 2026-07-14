@@ -1,0 +1,8 @@
+{
+  "${modID}:ConfigPanel": {
+    "TEXT": [
+      "Disable mod content for other characters",
+      "When enabled, other characters can no longer obtain Mizuki's cards through #yPrismatic #yShard, #yForeign #yInfluence, the #yDiverse modifier, etc. NL Relics, potions and events are always Mizuki-only regardless of this setting."
+    ]
+  }
+}

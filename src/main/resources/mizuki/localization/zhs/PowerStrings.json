@@ -1,0 +1,150 @@
+{
+  "${modID}:ReturnToNestPower": {
+    "NAME": "归巢",
+    "DESCRIPTIONS": [
+      "回合结束时，对所有敌人造成 #b",
+      " 层 #y神经损伤 。"
+    ]
+  },
+  "${modID}:TranquilEraPower": {
+    "NAME": "静谧时代",
+    "DESCRIPTIONS": [
+      "每回合开始时，获得 #b",
+      " 点 #y希望 。"
+    ]
+  },
+  "${modID}:ExaltationPower": {
+    "NAME": "升格",
+    "DESCRIPTIONS": [
+      "每回合开始时，获得 #b",
+      " 点 #y力量 ，自身受到 #b",
+      " 层 #y神经损伤 。"
+    ]
+  },
+  "${modID}:NervousImpairmentPower": {
+    "NAME": "神经损伤",
+    "DESCRIPTIONS": [
+      "达到 #b10 层后爆发并清零，获得 #b1 层 #y癫狂 。 NL 被 #y眩晕 时不会累积神经损伤。",
+      " 当前持有 #b",
+      " 层。"
+    ]
+  },
+  "${modID}:FrenzyPower": {
+    "NAME": "癫狂",
+    "DESCRIPTIONS": [
+      "每获得 #b1 层，损失为 #y癫狂 当前层数 #b10 倍的生命。 NL 怪物首次获得时被 #y眩晕 。"
+    ]
+  },
+  "${modID}:InflictNervousImpairmentPower": {
+    "NAME": "腐化",
+    "DESCRIPTIONS": [
+      "攻击时，对目标造成 #y攻击伤害 #b",
+      " 倍的 #y神经损伤 。 每回合减少 #b1 层"
+    ]
+  },
+  "${modID}:AwakenPower": {
+    "NAME": "觉醒",
+    "DESCRIPTIONS": [
+      "每次打出攻击牌时消耗一层，使攻击牌造成 #b2 倍伤害和 #b2 点额外伤害。当前持有 #b%d 层。"
+    ]
+  },
+  "${modID}:CountertransferencePower": {
+    "NAME": "反移情",
+    "DESCRIPTIONS": [
+      "死亡时，回复你最大生命值 的 #b",
+      "% 。"
+    ]
+  },
+  "${modID}:IncreaseMaxHealthPower": {
+    "NAME": "同化",
+    "DESCRIPTIONS": [
+      "战斗胜利时，获得 #b",
+      " 点 最大生命值 。"
+    ]
+  },
+  "${modID}:GainEnergyPower": {
+    "NAME": "标准化-β",
+    "DESCRIPTIONS": [
+      "回合开始时，获得 "
+    ]
+  },
+  "${modID}:IntoxicationPower": {
+    "NAME": "迷醉",
+    "DESCRIPTIONS": [
+      "受到 #y神经损伤 时，抽 #b",
+      " 张牌 。"
+    ]
+  },
+  "${modID}:MegaEvolutionPower": {
+    "NAME": "超进化",
+    "DESCRIPTIONS": [
+      "受到 #y神经损伤 时，获得 [E] 。"
+    ]
+  },
+  "${modID}:PriceOfPeacePower": {
+    "NAME": "息潮的代价",
+    "DESCRIPTIONS": [
+      "每打出一张牌，对所有敌人造成 #b",
+      " 层 #y神经损伤 。 回合开始时， 失去 #b",
+      " 点 [E] 。"
+    ]
+  },
+  "${modID}:GlowingJellyfishPower": {
+    "NAME": "发光水母",
+    "DESCRIPTIONS": [
+      "本回合内每打出一张牌，对所有敌人造成 #b",
+      " 层 #y神经损伤 。"
+    ]
+  },
+  "${modID}:LighthousePower": {
+    "NAME": "灯塔",
+    "DESCRIPTIONS": [
+      "每回合开始时失去 #b",
+      " 层 #y神经损伤 。"
+    ]
+  },
+  "${modID}:HopePower": {
+    "NAME": "希望",
+    "DESCRIPTIONS": [
+      "消耗希望可以触发某些卡牌的额外效果。"
+    ]
+  },
+  "${modID}:OriginiumsPower": {
+    "NAME": "源石结晶化",
+    "DESCRIPTIONS": [
+      "造成的伤害翻倍。 NL 回合结束时损失 #b3 点生命。"
+    ]
+  },
+  "${modID}:ChildhoodsEndPower": {
+    "NAME": "童年的终结",
+    "DESCRIPTIONS": [
+      "受到的所有伤害减半。"
+    ]
+  },
+  "${modID}:DeterminationPower": {
+    "NAME": "决心",
+    "DESCRIPTIONS": [
+      "回合开始时获得 #b",
+      " 层 #y再生 。 回合结束时，失去 #b1 #y希望 和 全部 #y格挡 。"
+    ]
+  },
+  "${modID}:EndlessLifePower": {
+    "NAME": "未尽的生命",
+    "DESCRIPTIONS": [
+      "获得 #y再生 时，获得 1 #y希望 。"
+    ]
+  },
+  "${modID}:FocusDisorderPower": {
+    "NAME": "专注失调",
+    "DESCRIPTIONS": [
+      "每回合自动打出抽到的第一张 #y技能 牌。"
+    ]
+  },
+  "${modID}:UrsusRoarPower": {
+    "NAME": "乌萨斯的怒号",
+    "DESCRIPTIONS": [
+      "接下来 #b",
+      " 回合，回合开始时所有敌人临时失去 #b3 点 #y力量 和 #b3 点 #y敏捷 。"
+    ]
+  }
+}

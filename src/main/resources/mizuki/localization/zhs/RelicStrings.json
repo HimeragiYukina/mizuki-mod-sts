@@ -1,0 +1,76 @@
+{
+  "${modID}:CaerulaHeart": {
+    "NAME": "深蓝之心",
+    "FLAVOR": "吞噬诞生之处随后死去的“初生”，其残存下来的核心器官。只有海嗣能够与之同化，却又只有人类能够理解蕴含其中的悲痛情感。",
+    "DESCRIPTIONS": [
+      "在每回合开始时获得 #b1 点额外能量。 NL 每场战斗开始时，自身受到 #b",
+      " 层 #y神经损伤 。"
+    ]
+  },
+  "${modID}:Bloom": {
+    "NAME": "“绽放”",
+    "FLAVOR": "在Touch的尝试下，自然暂时向你敞开心扉。",
+    "DESCRIPTIONS": [
+      "每回合第一次失去生命时，获得 #b",
+      " 点 #y希望 。"
+    ]
+  },
+  "${modID}:Marionette": {
+    "NAME": "悬丝傀儡",
+    "FLAVOR": "越是用力想要挣脱，丝线就缠得越紧。你真的认为自己仍在思考？",
+    "DESCRIPTIONS": [
+      "敌人的 #y神经损伤 触发时，额外损失 #b",
+      " 点生命。"
+    ]
+  },
+  "${modID}:GildedBoneDice": {
+    "NAME": "镶金骨骰",
+    "FLAVOR": "镶金的骨骰只有一面刻着代表生存的印记，至于其他十九面......",
+    "DESCRIPTIONS": [
+      "每场战斗开始时，随机触发以下效果之一：对随机敌人造成 #b",
+      " 点伤害；获得 #b",
+      " 点 #y格挡 ；获得 #b",
+      " 点 #y希望 。"
+    ]
+  },
+  "${modID}:VitalCells": {
+    "NAME": "生机细胞",
+    "FLAVOR": "离开了躯体，它们依然记得如何愈合。",
+    "DESCRIPTIONS": [
+      "每场战斗开始时，获得 #b",
+      " 层 #y再生 。"
+    ]
+  },
+  "${modID}:FirstAidKitRelic": {
+    "NAME": "战地急救箱",
+    "FLAVOR": "里面的东西总比看上去多一件。",
+    "DESCRIPTIONS": [
+      "每当你回复生命时，额外回复 #b",
+      " 点。"
+    ]
+  },
+  "${modID}:GreatSuccess": {
+    "NAME": "大成功",
+    "FLAVOR": "骰子落定——大成功！",
+    "DESCRIPTIONS": [
+      "每场战斗开始时，获得 #b",
+      " 点 #y希望 。"
+    ]
+  },
+  "${modID}:FamiliarEmblem": {
+    "NAME": "似曾相识的徽记",
+    "FLAVOR": "你确信从未见过它，却能描绘出每一道纹路。",
+    "DESCRIPTIONS": [
+      "每回合开始时，对随机敌人造成 #b",
+      " 层 #y神经损伤 。"
+    ]
+  },
+  "${modID}:CaerulaArborRelic": {
+    "NAME": "深蓝之树",
+    "FLAVOR": "通过祂的躯体，水月得以成为祂们的一员。",
+    "DESCRIPTIONS": [
+      "每次作战后，若生命值相对作战前未减少，获得 #b",
+      " 最大生命 。 NL 获得一瓶 #y神经损伤试剂 。"
+    ]
+  }
+}

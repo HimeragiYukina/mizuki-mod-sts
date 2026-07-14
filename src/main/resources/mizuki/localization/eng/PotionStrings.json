@@ -1,0 +1,38 @@
+{
+  "${modID}:NervousImpairmentPotion": {
+    "NAME": "Nervous Impairment Reagent",
+    "DESCRIPTIONS": [
+      "Apply #b",
+      " #yNervous #yImpairment ."
+    ]
+  },
+  "${modID}:FirstAidKitPotion": {
+    "NAME": "First Aid Kit",
+    "DESCRIPTIONS": [
+      "Increase your Max HP by #b",
+      " % ."
+    ]
+  },
+  "${modID}:HopePotion": {
+    "NAME": "Font of Hope",
+    "DESCRIPTIONS": [
+      "Gain #b",
+      " #yHope ."
+    ]
+  },
+  "${modID}:RegenPotion": {
+    "NAME": "Vitality Reagent",
+    "DESCRIPTIONS": [
+      "Gain #b",
+      " Regen and #b",
+      " #yHope ."
+    ]
+  },
+  "${modID}:DeepBlueTidePotion": {
+    "NAME": "Deep-Blue Tide",
+    "DESCRIPTIONS": [
+      "Apply #b",
+      " #yNervous #yImpairment to ALL enemies."
+    ]
+  }
+}

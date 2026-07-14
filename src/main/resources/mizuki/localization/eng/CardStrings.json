@@ -1,0 +1,323 @@
+{
+  "${modID}:Strike": {
+    "NAME": "Umbrella Strike",
+    "DESCRIPTION": "Deal !D! damage and apply !M! mizuki:Nervous_Impairment ."
+  },
+  "${modID}:Defend": {
+    "NAME": "Umbrella Defend",
+    "DESCRIPTION": "Gain !B! Block and !M! mizuki:Hope . Gain !M! mizuki:Nervous_Impairment ."
+  },
+  "${modID}:WaterWave": {
+    "NAME": "Water Wave",
+    "DESCRIPTION": "Deal !D! damage. Gain !M! Regen ."
+  },
+  "${modID}:SelfRegen": {
+    "NAME": "Feed",
+    "DESCRIPTION": "Convert up to !M! mizuki:Hope into that much Regen . Exhaust ."
+  },
+  "${modID}:FastRegen": {
+    "NAME": "Grilled Tentacle",
+    "DESCRIPTION": "Gain !M! Regen . Exhaust ."
+  },
+  "${modID}:DoubleRegen": {
+    "NAME": "Limb Regrowth",
+    "DESCRIPTION": "Double your Regen . If you have none, gain !M! Regen . Exhaust ."
+  },
+  "${modID}:EnergyDrink": {
+    "NAME": "Energy Drink",
+    "DESCRIPTION": "Gain [E] . Gain !M! mizuki:Hope . Gain !mizuki:selfni! mizuki:Nervous_Impairment . Exhaust .",
+    "UPGRADE_DESCRIPTION": "Gain [E] [E] . Gain !M! mizuki:Hope . Gain !mizuki:selfni! mizuki:Nervous_Impairment . Exhaust ."
+  },
+  "${modID}:MegaEvolution": {
+    "NAME": "Mega Evolution",
+    "DESCRIPTION": "Whenever you gain mizuki:Nervous_Impairment , gain [E] ."
+  },
+  "${modID}:TraumaticHysteria": {
+    "NAME": "Traumatic Hysteria",
+    "DESCRIPTION": "Gain !M! mizuki:Corruption . NL Exhaust ."
+  },
+  "${modID}:Awaken": {
+    "NAME": "Awaken",
+    "DESCRIPTION": "Gain !M! mizuki:Awakening . NL Exhaust ."
+  },
+  "${modID}:ProfoundSilence": {
+    "NAME": "The Great Silence",
+    "DESCRIPTION": "Apply !M! mizuki:Nervous_Impairment to ALL enemies. NL Exhaust ."
+  },
+  "${modID}:PrisonersDilemma": {
+    "NAME": "Prisoner's Dilemma",
+    "DESCRIPTION": "Deal !D! damage and apply !M! mizuki:Constricted to the target enemy and a random other enemy."
+  },
+  "${modID}:MoonInTheWater": {
+    "NAME": "Moon in the Water",
+    "DESCRIPTION": " mizuki:Stun the target enemy. Deal !D! damage to random enemies !M! times. Gain 6 mizuki:Nervous_Impairment ."
+  },
+  "${modID}:EntreatyOfTheHerald": {
+    "NAME": "Entreaty of the Herald",
+    "DESCRIPTION": "Apply mizuki:Slow to ALL enemies. Exhaust ."
+  },
+  "${modID}:CaerulorumSemina": {
+    "NAME": "Caerulorum Semina",
+    "DESCRIPTION": "Apply !M! mizuki:Countertransference to ALL enemies. Exhaust ."
+  },
+  "${modID}:Sublimation": {
+    "NAME": "Sublimation",
+    "DESCRIPTION": "Gain !M! Strength , Dexterity , Regen and mizuki:Plated_Armor ."
+  },
+  "${modID}:Bartending": {
+    "NAME": "Bartending",
+    "DESCRIPTION": "Obtain 1 of Mizuki's exclusive potions. NL Exhaust ."
+  },
+  "${modID}:TentacleStrike": {
+    "NAME": "Tentacle Strike",
+    "DESCRIPTION": "Deal !D! damage and apply !M! mizuki:Nervous_Impairment ."
+  },
+  "${modID}:Ascension": {
+    "NAME": "Ascension",
+    "DESCRIPTION": " Gain !M! mizuki:Corruption .",
+    "UPGRADE_DESCRIPTION": " Retain . Gain !M! mizuki:Corruption ."
+  },
+  "${modID}:Dream": {
+    "NAME": "Dream",
+    "DESCRIPTION": "Gain !M! mizuki:Nervous_Impairment . Gain !B! Block . NL Consume 1 mizuki:Hope : gain 5 additional Block . Exhaust .",
+    "UPGRADE_DESCRIPTION": "Gain !M! mizuki:Nervous_Impairment . Gain !B! Block . NL Consume 1 mizuki:Hope : gain 5 additional Block . Exhaust . Retain ."
+  },
+  "${modID}:CaerulaRitual": {
+    "NAME": "Caerula Ritual",
+    "DESCRIPTION": " Innate . ALL enemies gain !M! Strength . Upon victory, gain !M! Max HP. Ethereal ."
+  },
+  "${modID}:PulseOfTheOcean": {
+    "NAME": "Pulse of the Ocean",
+    "DESCRIPTION": " Gain !M! mizuki:Nervous_Impairment . At the start of each turn, gain [E] ."
+  },
+  "${modID}:Intoxication": {
+    "NAME": "Intoxication",
+    "DESCRIPTION": "Whenever you gain mizuki:Nervous_Impairment , draw !M! cards. Ethereal ."
+  },
+  "${modID}:PriceOfPeace": {
+    "NAME": "Price of Peace",
+    "DESCRIPTION": "Whenever you play a card, apply !M! mizuki:Nervous_Impairment to ALL enemies. At the start of your turn, lose [E] . Ethereal ."
+  },
+  "${modID}:GlowingJellyfish": {
+    "NAME": "Glowing Jellyfish",
+    "DESCRIPTION": "This turn, whenever you play a card, apply !M! mizuki:Nervous_Impairment to ALL enemies. NL Exhaust .",
+    "UPGRADE_DESCRIPTION": "This turn, whenever you play a card, apply !M! mizuki:Nervous_Impairment to ALL enemies. "
+  },
+  "${modID}:Memories": {
+    "NAME": "Memories",
+    "DESCRIPTION": "Gain !M! Regen . Lose !M! mizuki:Nervous_Impairment . NL Exhaust ."
+  },
+  "${modID}:Reunion": {
+    "NAME": "Reunion",
+    "DESCRIPTION": "Draw !M! cards. Gain [E] . Gain !mizuki:selfni! mizuki:Nervous_Impairment . ",
+    "UPGRADE_DESCRIPTION": "Draw !M! cards. Gain [E] [E] . Gain !mizuki:selfni! mizuki:Nervous_Impairment . "
+  },
+  "${modID}:Lighthouse": {
+    "NAME": "Lighthouse",
+    "DESCRIPTION": "At the start of your turn, lose !M! mizuki:Nervous_Impairment . Ethereal .",
+    "UPGRADE_DESCRIPTION": "At the start of your turn, lose !M! mizuki:Nervous_Impairment ."
+  },
+  "${modID}:DariosLantern": {
+    "NAME": "Dario's Lantern",
+    "DESCRIPTION": "Deal !D! damage. Lose !M! mizuki:Nervous_Impairment . NL Consume 1 mizuki:Hope to add a *Lingering_Glimmer to your draw pile."
+  },
+  "${modID}:ChildhoodsEnd": {
+    "NAME": "Childhood's End",
+    "DESCRIPTION": " Halve ALL damage you take."
+  },
+  "${modID}:OnFire": {
+    "NAME": "Warming Fire",
+    "DESCRIPTION": " Lose !M! mizuki:Nervous_Impairment . "
+  },
+  "${modID}:Call": {
+    "NAME": "Call",
+    "DESCRIPTION": " Deal !D! damage and apply !M! mizuki:Nervous_Impairment . NL Consume 1 mizuki:Hope : apply the mizuki:Nervous_Impairment again."
+  },
+  "${modID}:Mist": {
+    "NAME": "Mist",
+    "DESCRIPTION": " Deal !D! damage and apply !M! mizuki:Nervous_Impairment to ALL enemies. NL Consume 1 mizuki:Hope : apply 1 additional stack. Exhaust . "
+  },
+  "${modID}:Reflection": {
+    "NAME": "Reflection",
+    "DESCRIPTION": " Convert all your mizuki:Nervous_Impairment into that much Regen . Exhaust . ",
+    "UPGRADE_DESCRIPTION": " Convert all your mizuki:Nervous_Impairment into that much Regen . Retain . Exhaust . "
+  },
+  "${modID}:Light": {
+    "NAME": "Light",
+    "DESCRIPTION": " Draw !M! cards. Lose !M! mizuki:Nervous_Impairment ."
+  },
+  "${modID}:Storm": {
+    "NAME": "Storm",
+    "DESCRIPTION": " Deal !D! damage and apply !M! mizuki:Nervous_Impairment to ALL enemies."
+  },
+  "${modID}:StrandingSwords": {
+    "NAME": "Stranding Swords",
+    "DESCRIPTION": " Deal !D! damage to ALL enemies. Draw !M! cards. Discard !M! cards."
+  },
+  "${modID}:LotteryTicket": {
+    "NAME": "Lottery Ticket",
+    "DESCRIPTION": " Randomly trigger one of the following: Deal !D! damage to a random enemy. Draw !M! cards. Gain !B! Block . NL Exhaust .",
+    "UPGRADE_DESCRIPTION": " Randomly trigger one of the following: Deal !D! damage to a random enemy. Draw !M! cards. Gain !B! Block . "
+  },
+  "${modID}:OriginiumSlugCraftBeer": {
+    "NAME": "Originium Slug Craft Beer",
+    "DESCRIPTION": "Draw !M! cards. Gain !M! Strength . Exhaust ."
+  },
+  "${modID}:Homeward": {
+    "NAME": "Homeward",
+    "DESCRIPTION": "Lose !M! mizuki:Nervous_Impairment . Draw !M! cards at the start of your next turn."
+  },
+  "${modID}:SafeHouse": {
+    "NAME": "Safe House",
+    "DESCRIPTION": "Gain !M! mizuki:Hope . Heal !M! HP. Exhaust ."
+  },
+  "${modID}:DimmedLighthouse": {
+    "NAME": "Dimmed Lighthouse",
+    "DESCRIPTION": "Gain !M! mizuki:Hope . Gain !mizuki:selfni! mizuki:Nervous_Impairment ."
+  },
+  "${modID}:Heritage": {
+    "NAME": "Golden Heritage",
+    "DESCRIPTION": "Gain !M! mizuki:Hope and !M! Gold. Exhaust ."
+  },
+  "${modID}:BuyNowPrintNow": {
+    "NAME": "Buy Now, Print Now",
+    "DESCRIPTION": "Double your mizuki:Hope . Exhaust ."
+  },
+  "${modID}:Resistance": {
+    "NAME": "Resistance",
+    "DESCRIPTION": "Deal !D! damage. Consume ALL your mizuki:Hope and deal !M! x that much additional damage. Exhaust ."
+  },
+  "${modID}:LingeringGlimmer": {
+    "NAME": "Lingering Glimmer",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies !M! times. Exhaust ."
+  },
+  "${modID}:UmbrellaTip": {
+    "NAME": "Umbrella Tip",
+    "DESCRIPTION": "Consume 1 mizuki:Hope : this attack deals !M! additional damage. NL Deal !D! damage."
+  },
+  "${modID}:WayOfEvolution": {
+    "NAME": "Way of Evolution",
+    "DESCRIPTION": "Choose your path of evolution. NL Exhaust ."
+  },
+  "${modID}:OriginiumsI": {
+    "NAME": "Originiums I",
+    "DESCRIPTION": "Lose !D! HP. Gain !M! Strength . Shuffle an *Originiums_II into your draw pile. Exhaust ."
+  },
+  "${modID}:OriginiumsII": {
+    "NAME": "Originiums II",
+    "DESCRIPTION": "Lose !D! HP. Gain !M! Strength . Shuffle an *Originiums_III into your draw pile. Exhaust ."
+  },
+  "${modID}:OriginiumsIII": {
+    "NAME": "Originiums III",
+    "DESCRIPTION": "Your damage is doubled. At the end of your turn, lose !M! HP."
+  },
+  "${modID}:Hesitation": {
+    "NAME": "Hesitation",
+    "DESCRIPTION": "Gain !M! Regen . Shuffle a *Vigil into your draw pile. Exhaust ."
+  },
+  "${modID}:Vigil": {
+    "NAME": "Vigil",
+    "DESCRIPTION": "Gain !M! Regen . Shuffle a *Determination into your draw pile. Exhaust ."
+  },
+  "${modID}:Determination": {
+    "NAME": "Determination",
+    "DESCRIPTION": "At the start of your turn, gain !M! Regen . At the end of your turn, lose 1 mizuki:Hope and ALL Block ."
+  },
+  "${modID}:EndlessLife": {
+    "NAME": "Endless Life",
+    "DESCRIPTION": "Whenever you gain Regen , gain 1 mizuki:Hope .",
+    "UPGRADE_DESCRIPTION": "Whenever you gain Regen , gain 1 mizuki:Hope . Innate ."
+  },
+  "${modID}:CRT": {
+    "NAME": "Old CRT",
+    "DESCRIPTION": "Ethereal . Replay the last card you played this turn. Exhaust ."
+  },
+  "${modID}:FocusDisorder": {
+    "NAME": "Focus Disorder",
+    "DESCRIPTION": "At the start of each turn, automatically play the first Skill you draw."
+  },
+  "${modID}:Invitation": {
+    "NAME": "Invitation",
+    "DESCRIPTION": "Apply !M! mizuki:Nervous_Impairment . Gain !B! Block ."
+  },
+  "${modID}:UrsusRoar": {
+    "NAME": "Ursus Roar",
+    "DESCRIPTION": "At the start of the next !M! turns, ALL enemies temporarily lose !M! Strength and !M! Dexterity. NL Exhaust ."
+  },
+  "${modID}:CaerulaTouch": {
+    "NAME": "Caerula Touch",
+    "DESCRIPTION": "Deal !D! damage and apply !M! mizuki:Nervous_Impairment ."
+  },
+  "${modID}:SurgingWaves": {
+    "NAME": "Surging Waves",
+    "DESCRIPTION": "Deal !D! damage and apply 1 mizuki:Nervous_Impairment to a random enemy, !M! times."
+  },
+  "${modID}:ManInTheMirror": {
+    "NAME": "Man in the Mirror",
+    "DESCRIPTION": "Deal !D! damage !M! times. If the target has mizuki:Nervous_Impairment , attack 1 additional time. NL Consume 1 mizuki:Hope : attack 1 additional time."
+  },
+  "${modID}:Sympathy": {
+    "NAME": "Sympathy",
+    "DESCRIPTION": "Deal !D! damage. Deals !M! additional damage for each mizuki:Nervous_Impairment on the target."
+  },
+  "${modID}:LightTouch": {
+    "NAME": "Light Touch",
+    "DESCRIPTION": "Deal !D! damage and apply !M! mizuki:Nervous_Impairment . Draw 1 card."
+  },
+  "${modID}:Noise": {
+    "NAME": "Noise",
+    "DESCRIPTION": "Deal !D! damage and apply !M! mizuki:Nervous_Impairment to ALL enemies, X times."
+  },
+  "${modID}:Crystal": {
+    "NAME": "Crystal",
+    "DESCRIPTION": "Deal damage equal to your current Block . Gain 1 mizuki:Nervous_Impairment ."
+  },
+  "${modID}:ReturnToNest": {
+    "NAME": "Return to the Nest",
+    "DESCRIPTION": "At the end of your turn, apply !M! mizuki:Nervous_Impairment to ALL enemies."
+  },
+  "${modID}:CognitiveFilter": {
+    "NAME": "Cognitive Filter",
+    "DESCRIPTION": "Deal !D! damage. Deals !M! additional damage for each mizuki:Nervous_Impairment you have. Exhaust ."
+  },
+  "${modID}:Confluence": {
+    "NAME": "Confluence",
+    "DESCRIPTION": "Deal !D! damage. Gain !M! mizuki:Hope ."
+  },
+  "${modID}:RejoinTheSwarm": {
+    "NAME": "Rejoin the Swarm",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. Gain !M! mizuki:Nervous_Impairment for each enemy hit."
+  },
+  "${modID}:TranquilEra": {
+    "NAME": "Age of the Silence",
+    "DESCRIPTION": "At the start of each turn, gain !M! mizuki:Hope ."
+  },
+  "${modID}:Exaltation": {
+    "NAME": "Exaltation",
+    "DESCRIPTION": "At the start of each turn, gain !M! Strength and 2 mizuki:Nervous_Impairment ."
+  },
+  "${modID}:Galaxy": {
+    "NAME": "\"Galaxy\"",
+    "DESCRIPTION": "Deal !D! damage. Apply !M! mizuki:Nervous_Impairment to ALL enemies."
+  },
+  "${modID}:CrystalLife": {
+    "NAME": "Crystal Life",
+    "DESCRIPTION": "Deal !D! damage. If you have Regen , apply !M! mizuki:Nervous_Impairment ."
+  },
+  "${modID}:FleshMutation": {
+    "NAME": "Flesh Mutation",
+    "DESCRIPTION": "Deal !D! damage. Apply !mizuki:ni! mizuki:Nervous_Impairment . Each time this card is played, its damage increases by !M! and its Nervous Impairment by 1 this combat."
+  },
+  "${modID}:SettingSun": {
+    "NAME": "Setting Sun",
+    "DESCRIPTION": "Remove ALL your mizuki:Nervous_Impairment . Heal !M! HP for each stack removed. Exhaust ."
+  },
+  "${modID}:Crystallize": {
+    "NAME": "Crystallize",
+    "DESCRIPTION": "Gain !B! Block and !M! Regen . NL Consume 1 mizuki:Hope : gain 2 additional Regen ."
+  },
+  "${modID}:Ripple": {
+    "NAME": "Ripple",
+    "DESCRIPTION": "Gain !B! Block . Lose all your mizuki:Nervous_Impairment and gain that much Block."
+  }
+}

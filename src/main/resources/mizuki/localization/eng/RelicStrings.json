@@ -1,0 +1,76 @@
+{
+  "${modID}:CaerulaHeart": {
+    "NAME": "Caerula Heart",
+    "FLAVOR": "The surviving core organ of a Firstborn that devoured its birthplace and then died. Only the Seaborn can assimilate with it, yet only humans can understand the grief it holds.",
+    "DESCRIPTIONS": [
+      "Gain #b1 additional [E] at the start of each turn. NL At the start of each combat, gain #b",
+      " #yNervous #yImpairment ."
+    ]
+  },
+  "${modID}:Bloom": {
+    "NAME": "\"Bloom\"",
+    "FLAVOR": "Under Touch's care, nature briefly opens its heart to you.",
+    "DESCRIPTIONS": [
+      "The first time you lose HP each turn, gain #b",
+      " #yHope ."
+    ]
+  },
+  "${modID}:Marionette": {
+    "NAME": "Marionette",
+    "FLAVOR": "The harder you struggle to break free, the tighter the strings wind. Do you truly believe you are still the one thinking?",
+    "DESCRIPTIONS": [
+      "Whenever an enemy's #yNervous #yImpairment triggers, it loses #b",
+      " additional HP."
+    ]
+  },
+  "${modID}:GildedBoneDice": {
+    "NAME": "Gilded Bone Dice",
+    "FLAVOR": "Only one face of the gilded bone dice bears the mark of survival. As for the other nineteen faces...",
+    "DESCRIPTIONS": [
+      "At the start of each combat, randomly trigger one of the following: deal #b",
+      " damage to a random enemy; gain #b",
+      " #yBlock ; gain #b",
+      " #yHope ."
+    ]
+  },
+  "${modID}:VitalCells": {
+    "NAME": "Vital Cells",
+    "FLAVOR": "Severed from the body, they still remember how to heal.",
+    "DESCRIPTIONS": [
+      "At the start of each combat, gain #b",
+      " #yRegen ."
+    ]
+  },
+  "${modID}:FirstAidKitRelic": {
+    "NAME": "Field First Aid Kit",
+    "FLAVOR": "There is always one more thing inside than there seems to be.",
+    "DESCRIPTIONS": [
+      "Whenever you heal HP, heal #b",
+      " more."
+    ]
+  },
+  "${modID}:GreatSuccess": {
+    "NAME": "Great Success",
+    "FLAVOR": "The dice settle — a great success!",
+    "DESCRIPTIONS": [
+      "At the start of each combat, gain #b",
+      " #yHope ."
+    ]
+  },
+  "${modID}:FamiliarEmblem": {
+    "NAME": "Familiar Emblem",
+    "FLAVOR": "You are certain you have never seen it, yet you could trace every line of it.",
+    "DESCRIPTIONS": [
+      "At the start of each turn, apply #b",
+      " #yNervous #yImpairment to a random enemy."
+    ]
+  },
+  "${modID}:CaerulaArborRelic": {
+    "NAME": "Caerula Arbor",
+    "FLAVOR": "Through its body, Mizuki becomes one of Them.",
+    "DESCRIPTIONS": [
+      "After each combat, if your HP did not decrease during the fight, gain #b",
+      " Max HP. NL Obtain a #yNervous #yImpairment #yReagent ."
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "ID": "NervousImpairmentKeyword",
+    "PROPER_NAME": "Nervous Impairment",
+    "NAMES": [
+      "nervous impairment",
+      "nervous_impairment"
+    ],
+    "DESCRIPTION": "Upon reaching #b10 stacks, it detonates and resets to 0, and the bearer gains #b1 #yFrenzy . NL #yStunned targets cannot accumulate Nervous Impairment."
+  },
+  {
+    "ID": "FrenzyKeyword",
+    "PROPER_NAME": "Frenzy",
+    "NAMES": [
+      "frenzy"
+    ],
+    "DESCRIPTION": "Whenever a stack is gained, the bearer loses HP equal to #b10 times its current #yFrenzy . NL A monster is #yStunned the first time it gains #yFrenzy ."
+  },
+  {
+    "ID": "StunnedKeyword",
+    "PROPER_NAME": "Stunned",
+    "NAMES": [
+      "stunned",
+      "stun"
+    ],
+    "DESCRIPTION": "Cannot act, and cannot accumulate #yNervous_Impairment ."
+  },
+  {
+    "ID": "InflictNervousImpairmentKeyword",
+    "PROPER_NAME": "Corruption",
+    "NAMES": [
+      "corruption"
+    ],
+    "DESCRIPTION": "When attacking, inflicts #yNervous_Impairment proportional to the #yattack #ydamage and the #yCorruption stacks. Decreases by #b1 each turn."
+  },
+  {
+    "ID": "AwakenKeyword",
+    "PROPER_NAME": "Awakening",
+    "NAMES": [
+      "awakening"
+    ],
+    "DESCRIPTION": "Each time you play an Attack, consume 1 stack: the Attack deals #b2 x damage plus #b2 extra damage."
+  },
+  {
+    "ID": "CountertransferenceKeyword",
+    "PROPER_NAME": "Countertransference",
+    "NAMES": [
+      "countertransference"
+    ],
+    "DESCRIPTION": "On death, heals you proportional to the number of stacks."
+  },
+  {
+    "ID": "ConstrictedKeyword",
+    "PROPER_NAME": "Constricted",
+    "NAMES": [
+      "constricted"
+    ],
+    "DESCRIPTION": "At the end of its turn, takes damage equal to the number of stacks."
+  },
+  {
+    "ID": "SlowKeyword",
+    "PROPER_NAME": "Slow",
+    "NAMES": [
+      "slow"
+    ],
+    "DESCRIPTION": "The target takes #b10% more damage from #yAttacks for each card you play this turn."
+  },
+  {
+    "ID": "PlatedArmorKeyword",
+    "PROPER_NAME": "Plated Armor",
+    "NAMES": [
+      "plated armor",
+      "plated_armor"
+    ],
+    "DESCRIPTION": "At the end of its turn, gains that much #yBlock . Decreases by #b1 when HP is lost to attack damage."
+  },
+  {
+    "ID": "HopeKeyword",
+    "PROPER_NAME": "Hope",
+    "NAMES": [
+      "hope"
+    ],
+    "DESCRIPTION": "An accumulating resource. Some cards consume, convert, or double your Hope to trigger additional effects."
+  }
+]

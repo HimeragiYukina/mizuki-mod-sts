@@ -1,0 +1,323 @@
+{
+  "${modID}:Strike": {
+    "NAME": "雨伞打击",
+    "DESCRIPTION": "造成 !D! 点 伤害 和 !M! 层 mizuki:神经损伤 。"
+  },
+  "${modID}:Defend": {
+    "NAME": "雨伞防御",
+    "DESCRIPTION": "获得 !B! 点 格挡 和 !M! 点 mizuki:希望 ，受到 !M! 层 mizuki:神经损伤 。"
+  },
+  "${modID}:WaterWave": {
+    "NAME": "水斩波",
+    "DESCRIPTION": "造成 !D! 点 伤害 。 获得 !M! 层 再生 。"
+  },
+  "${modID}:SelfRegen": {
+    "NAME": "进食",
+    "DESCRIPTION": "将至多 !M! 点 mizuki:希望 转化为等量的 再生 。 消耗 。"
+  },
+  "${modID}:FastRegen": {
+    "NAME": "触手烧烤",
+    "DESCRIPTION": "获得 !M! 层 再生 。 消耗 。 "
+  },
+  "${modID}:DoubleRegen": {
+    "NAME": "断肢再生",
+    "DESCRIPTION": "将你的 再生 翻倍。 如果没有 再生 ，获得 !M! 层 再生 。 消耗 。 "
+  },
+  "${modID}:EnergyDrink": {
+    "NAME": "能量饮料",
+    "DESCRIPTION": "获得 [E] 。 获得 !M! mizuki:希望 。 受到 !mizuki:selfni! 层 mizuki:神经损伤 。 消耗 。",
+    "UPGRADE_DESCRIPTION": "获得 [E] [E] 。 获得 !M! mizuki:希望 。 受到 !mizuki:selfni! 层 mizuki:神经损伤 。 消耗 。"
+  },
+  "${modID}:MegaEvolution": {
+    "NAME": "超进化",
+    "DESCRIPTION": " 受到 mizuki:神经损伤 时，获得 [E] 。"
+  },
+  "${modID}:TraumaticHysteria": {
+    "NAME": "创伤性癔症",
+    "DESCRIPTION": "获得 !M! 层 mizuki:腐化 。 NL 消耗 。"
+  },
+  "${modID}:Awaken": {
+    "NAME": "唤醒",
+    "DESCRIPTION": "获得 !M! 层 mizuki:觉醒 。 NL 消耗 。"
+  },
+  "${modID}:ProfoundSilence": {
+    "NAME": "大静谧",
+    "DESCRIPTION": "对所有敌人造成 !M! 层 mizuki:神经损伤 。 NL 消耗 。"
+  },
+  "${modID}:PrisonersDilemma": {
+    "NAME": "囚徒困境",
+    "DESCRIPTION": "对目标敌人和另一名随机敌人造成 !D! 点 伤害 和 !M! 点 mizuki:缠绕 。"
+  },
+  "${modID}:MoonInTheWater": {
+    "NAME": "镜花水月",
+    "DESCRIPTION": " mizuki:眩晕 目标敌人。 随机对敌人造成 !D! 点伤害 !M! 次。 自身受到 6 层 mizuki:神经损伤 。"
+  },
+  "${modID}:EntreatyOfTheHerald": {
+    "NAME": "使者之约",
+    "DESCRIPTION": "对所有敌人施加 mizuki:缓慢 。 消耗 。"
+  },
+  "${modID}:CaerulorumSemina": {
+    "NAME": "深蓝之籽",
+    "DESCRIPTION": "对所有敌人施加 !M! 层 mizuki:反移情 。 消耗 。"
+  },
+  "${modID}:Sublimation": {
+    "NAME": "升华",
+    "DESCRIPTION": "获得 !M! 层 力量 、 敏捷 、 再生 和 mizuki:多层护甲 。"
+  },
+  "${modID}:Bartending": {
+    "NAME": "调酒",
+    "DESCRIPTION": "获得 1 瓶水月专属药水 。 NL 消耗 。"
+  },
+  "${modID}:TentacleStrike": {
+    "NAME": "触手打击",
+    "DESCRIPTION": "造成 !D! 点 伤害 和 !M! 层 mizuki:神经损伤 。"
+  },
+  "${modID}:Ascension": {
+    "NAME": "飞升",
+    "DESCRIPTION": " 获得 !M! 层 mizuki:腐化 。",
+    "UPGRADE_DESCRIPTION": " 保留 。 获得 !M! 层 mizuki:腐化 。"
+  },
+  "${modID}:Dream": {
+    "NAME": "梦境",
+    "DESCRIPTION": "受到 !M! 层 mizuki:神经损伤 ，获得 !B! 点 格挡 。 NL 消耗1点 mizuki:希望 ：额外获得 5 点 格挡 。 消耗 。",
+    "UPGRADE_DESCRIPTION": "受到 !M! 层 mizuki:神经损伤 ，获得 !B! 点 格挡 。 NL 消耗1点 mizuki:希望 ：额外获得 5 点 格挡 。 消耗 。 保留 。"
+  },
+  "${modID}:CaerulaRitual": {
+    "NAME": "深蓝仪式",
+    "DESCRIPTION": " 固有 。 所有敌人获得 !M! 点 力量 , 战斗胜利时获得 !M! 点最大生命值。 虚无 。"
+  },
+  "${modID}:PulseOfTheOcean": {
+    "NAME": "海洋的脉搏",
+    "DESCRIPTION": " 受到 !M! 层 mizuki:神经损伤 。 每回合开始时，获得 [E] 。"
+  },
+  "${modID}:Intoxication": {
+    "NAME": "迷醉",
+    "DESCRIPTION": "每次受到 mizuki:神经损伤 时，抽 !M! 张牌 。 虚无 。"
+  },
+  "${modID}:PriceOfPeace": {
+    "NAME": "息潮的代价",
+    "DESCRIPTION": "每打出一张牌，对所有敌人造成 !M! 层 mizuki:神经损伤 。 回合开始时，失去 [E] 。 虚无 。"
+  },
+  "${modID}:GlowingJellyfish": {
+    "NAME": "发光水母",
+    "DESCRIPTION": "本回合内每打出一张牌，对所有敌人造成 !M! 层 mizuki:神经损伤 。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "本回合内每打出一张牌，对所有敌人造成 !M! 层 mizuki:神经损伤 。 "
+  },
+  "${modID}:Memories": {
+    "NAME": "回忆",
+    "DESCRIPTION": "获得 !M! 层 再生 。 失去 !M! 层 mizuki:神经损伤 。 NL 消耗 。"
+  },
+  "${modID}:Reunion": {
+    "NAME": "再会",
+    "DESCRIPTION": "抽 !M! 张牌。 获得 [E] 。 受到 !mizuki:selfni! 层 mizuki:神经损伤 。 ",
+    "UPGRADE_DESCRIPTION": "抽 !M! 张牌。 获得 [E] [E] 。 受到 !mizuki:selfni! 层 mizuki:神经损伤 。 "
+  },
+  "${modID}:Lighthouse": {
+    "NAME": "灯塔",
+    "DESCRIPTION": "回合开始时失去 !M! 层 mizuki:神经损伤 。 虚无 。",
+    "UPGRADE_DESCRIPTION": "回合开始时失去 !M! 层 mizuki:神经损伤 。"
+  },
+  "${modID}:DariosLantern": {
+    "NAME": "达里奥的提灯",
+    "DESCRIPTION": "造成 !D! 点 伤害 ， 失去 !M! 层 mizuki:神经损伤 。 NL 消耗1点 mizuki:希望 ，将 *残存微光 加入 抽牌堆 。"
+  },
+  "${modID}:ChildhoodsEnd": {
+    "NAME": "童年的终结",
+    "DESCRIPTION": " 受到的所有伤害减半。"
+  },
+  "${modID}:OnFire": {
+    "NAME": "温暖的火",
+    "DESCRIPTION": " 失去 !M! 层 mizuki:神经损伤 。 "
+  },
+  "${modID}:Call": {
+    "NAME": "呼唤",
+    "DESCRIPTION": " 造成 !D! 点 伤害 和 !M! 层 mizuki:神经损伤 。 NL 消耗1点 mizuki:希望 ：再次施加 !M! 层 mizuki:神经损伤 。"
+  },
+  "${modID}:Mist": {
+    "NAME": "白雾",
+    "DESCRIPTION": " 对所有敌人造成 !D! 点 伤害 和 !M! 层 mizuki:神经损伤 。 NL 消耗1点 mizuki:希望 ：额外施加 1 层。 消耗 。 "
+  },
+  "${modID}:Reflection": {
+    "NAME": "倒影",
+    "DESCRIPTION": " 将自身所有的 mizuki:神经损伤 转化为等量的 再生 。 消耗 。 ",
+    "UPGRADE_DESCRIPTION": " 将自身所有的 mizuki:神经损伤 转化为等量的 再生 。 保留 。 消耗 。 "
+  },
+  "${modID}:Light": {
+    "NAME": "光芒",
+    "DESCRIPTION": " 抽 !M! 张牌 。 失去 !M! 层 mizuki:神经损伤 。"
+  },
+  "${modID}:Storm": {
+    "NAME": "风暴",
+    "DESCRIPTION": " 对所有敌人造成 !D! 点 伤害 和 !M! 层 mizuki:神经损伤 。"
+  },
+  "${modID}:StrandingSwords": {
+    "NAME": "搅动潮汐之剑",
+    "DESCRIPTION": " 对所有敌人造成 !D! 点 伤害 。 抽 !M! 张牌。 丢弃 !M! 张牌。"
+  },
+  "${modID}:LotteryTicket": {
+    "NAME": "奖券",
+    "DESCRIPTION": " 随机触发以下三种效果之一： 对随机敌人造成 !D! 点伤害。 抽 !M! 张牌。 获得 !B! 点 格挡 。 消耗 。",
+    "UPGRADE_DESCRIPTION": " 随机触发以下三种效果之一： 对随机敌人造成 !D! 点伤害。 抽 !M! 张牌。 获得 !B! 点 格挡 。 "
+  },
+  "${modID}:OriginiumSlugCraftBeer": {
+    "NAME": "源石虫精酿啤酒",
+    "DESCRIPTION": "抽 !M! 张牌 。 获得 !M! 点 力量 。 消耗 。"
+  },
+  "${modID}:Homeward": {
+    "NAME": "归乡",
+    "DESCRIPTION": "失去 !M! 层 mizuki:神经损伤 。下回合开始时抽 !M! 张牌 。"
+  },
+  "${modID}:SafeHouse": {
+    "NAME": "安全屋",
+    "DESCRIPTION": "获得 !M! 点 mizuki:希望 。 回复 !M! 点 生命值 。 消耗 。"
+  },
+  "${modID}:DimmedLighthouse": {
+    "NAME": "晦暗灯塔",
+    "DESCRIPTION": "获得 !M! 点 mizuki:希望 ，受到 !mizuki:selfni! 层 mizuki:神经损伤 。"
+  },
+  "${modID}:Heritage": {
+    "NAME": "黄金的遗产",
+    "DESCRIPTION": "获得 !M! 点 mizuki:希望 和 !M! 金币 。 消耗 。"
+  },
+  "${modID}:BuyNowPrintNow": {
+    "NAME": "现买现印",
+    "DESCRIPTION": "将你的 mizuki:希望 翻倍。 消耗 。"
+  },
+  "${modID}:Resistance": {
+    "NAME": "抗争",
+    "DESCRIPTION": "造成 !D! 点伤害。 消耗所有 mizuki:希望 ，并造成消耗的希望 !M! 倍的伤害 。 消耗 。"
+  },
+  "${modID}:LingeringGlimmer": {
+    "NAME": "残存微光",
+    "DESCRIPTION": "对所有敌人造成 !D! 点伤害 !M! 次。 消耗 。"
+  },
+  "${modID}:UmbrellaTip": {
+    "NAME": "雨伞尖",
+    "DESCRIPTION": "消耗1点 mizuki:希望 ，使本次伤害提高 !M! 。 NL 造成 !D! 点伤害。"
+  },
+  "${modID}:WayOfEvolution": {
+    "NAME": "进化之路",
+    "DESCRIPTION": "选择你的进化之路。 NL 消耗 。"
+  },
+  "${modID}:OriginiumsI": {
+    "NAME": "源石I",
+    "DESCRIPTION": "损失 !D! 点生命，获得 !M! 点 力量 ，将一张 *源石II 洗入抽牌堆。 消耗 。"
+  },
+  "${modID}:OriginiumsII": {
+    "NAME": "源石II",
+    "DESCRIPTION": "损失 !D! 点生命，获得 !M! 点 力量 ，将一张 *源石III 洗入抽牌堆。 消耗 。"
+  },
+  "${modID}:OriginiumsIII": {
+    "NAME": "源石III",
+    "DESCRIPTION": "造成的伤害翻倍。 回合结束时损失 !M! 点生命。"
+  },
+  "${modID}:Hesitation": {
+    "NAME": "犹疑",
+    "DESCRIPTION": "获得 !M! 层 再生 。 将一张 *观望 洗入抽牌堆。 消耗 。"
+  },
+  "${modID}:Vigil": {
+    "NAME": "观望",
+    "DESCRIPTION": "获得 !M! 层 再生 。 将一张 *决心 洗入抽牌堆。 消耗 。"
+  },
+  "${modID}:Determination": {
+    "NAME": "决心",
+    "DESCRIPTION": "回合开始时获得 !M! 层 再生 。 回合结束时，失去 1 mizuki:希望 和 全部 格挡 。"
+  },
+  "${modID}:EndlessLife": {
+    "NAME": "未尽的生命",
+    "DESCRIPTION": "获得 再生 时，获得 1 mizuki:希望 。",
+    "UPGRADE_DESCRIPTION": "获得 再生 时，获得 1 mizuki:希望 。 固有 。"
+  },
+  "${modID}:CRT": {
+    "NAME": "老式显像器",
+    "DESCRIPTION": "虚无 。 重放本回合打出的上一张牌。 消耗 。"
+  },
+  "${modID}:FocusDisorder": {
+    "NAME": "专注失调",
+    "DESCRIPTION": "每回合自动打出抽到的第一张 技能 牌。"
+  },
+  "${modID}:Invitation": {
+    "NAME": "邀约",
+    "DESCRIPTION": "造成 !M! 层 mizuki:神经损伤 。 获得 !B! 点 格挡 。"
+  },
+  "${modID}:UrsusRoar": {
+    "NAME": "乌萨斯的怒号",
+    "DESCRIPTION": "下 !M! 回合开始时，所有敌人临时失去 !M! 点 力量 和 !M! 点 敏捷 。 NL 消耗 。"
+  },
+  "${modID}:CaerulaTouch": {
+    "NAME": "深蓝之触",
+    "DESCRIPTION": "造成 !D! 点 伤害 ， 造成 !M! 层 mizuki:神经损伤 。"
+  },
+  "${modID}:SurgingWaves": {
+    "NAME": "波涛迭起",
+    "DESCRIPTION": "随机对敌人造成 !D! 点 伤害 和 1 层 mizuki:神经损伤 ， 共 !M! 次。"
+  },
+  "${modID}:ManInTheMirror": {
+    "NAME": "镜中人",
+    "DESCRIPTION": "造成 !D! 点 伤害 !M! 次。 如果目标拥有 mizuki:神经损伤 ，额外攻击 1 次。 NL 消耗1点 mizuki:希望 ：额外攻击 1 次。"
+  },
+  "${modID}:Sympathy": {
+    "NAME": "交感",
+    "DESCRIPTION": "造成 !D! 点 伤害 。 目标每有 1 层 mizuki:神经损伤 ，此伤害提高 !M! 点。"
+  },
+  "${modID}:LightTouch": {
+    "NAME": "轻触",
+    "DESCRIPTION": "造成 !D! 点 伤害 和 !M! 层 mizuki:神经损伤 。 抽 1 张牌。"
+  },
+  "${modID}:Noise": {
+    "NAME": "噪声",
+    "DESCRIPTION": "对所有敌人造成 !D! 点 伤害 和 !M! 层 mizuki:神经损伤 ， 共 X 次。"
+  },
+  "${modID}:Crystal": {
+    "NAME": "晶体",
+    "DESCRIPTION": "造成等同于你当前 格挡 的 伤害 。 自身受到 1 层 mizuki:神经损伤 。"
+  },
+  "${modID}:ReturnToNest": {
+    "NAME": "归巢",
+    "DESCRIPTION": "回合结束时，对所有敌人造成 !M! 层 mizuki:神经损伤 。"
+  },
+  "${modID}:CognitiveFilter": {
+    "NAME": "认知滤镜",
+    "DESCRIPTION": "造成 !D! 点 伤害 。 你每有 1 层 mizuki:神经损伤 ，此伤害提高 !M! 点。 消耗 。"
+  },
+  "${modID}:Confluence": {
+    "NAME": "归流",
+    "DESCRIPTION": "造成 !D! 点 伤害 。 获得 !M! 点 mizuki:希望 。"
+  },
+  "${modID}:RejoinTheSwarm": {
+    "NAME": "重返大群",
+    "DESCRIPTION": "对所有敌人造成 !D! 点 伤害 。 每命中一名敌人，自身受到 !M! 层 mizuki:神经损伤 。"
+  },
+  "${modID}:TranquilEra": {
+    "NAME": "静谧时代",
+    "DESCRIPTION": "每回合开始时，获得 !M! 点 mizuki:希望 。"
+  },
+  "${modID}:Exaltation": {
+    "NAME": "升格",
+    "DESCRIPTION": "每回合开始时，获得 !M! 点 力量 ，自身受到 2 层 mizuki:神经损伤 。"
+  },
+  "${modID}:Galaxy": {
+    "NAME": "“银河”",
+    "DESCRIPTION": "造成 !D! 点 伤害 。 对所有敌人造成 !M! 层 mizuki:神经损伤 。"
+  },
+  "${modID}:CrystalLife": {
+    "NAME": "晶体生命",
+    "DESCRIPTION": "造成 !D! 点 伤害 。 如果你拥有 再生 ，造成 !M! 层 mizuki:神经损伤 。"
+  },
+  "${modID}:FleshMutation": {
+    "NAME": "血肉畸变",
+    "DESCRIPTION": "造成 !D! 点 伤害 ，施加 !mizuki:ni! 层 mizuki:神经损伤 。 每次打出后，此牌本场战斗的伤害提高 !M! 点，神经损伤提高 1 点。"
+  },
+  "${modID}:SettingSun": {
+    "NAME": "残阳",
+    "DESCRIPTION": "移除你的所有 mizuki:神经损伤 ，每移除 1 层，回复 !M! 点 生命 。 消耗 。"
+  },
+  "${modID}:Crystallize": {
+    "NAME": "结晶",
+    "DESCRIPTION": "获得 !B! 点 格挡 和 !M! 层 再生 。 NL 消耗1点 mizuki:希望 ：额外获得 2 层 再生 。"
+  },
+  "${modID}:Ripple": {
+    "NAME": "波纹",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 失去全部 mizuki:神经损伤 ，并获得等量的 格挡 。"
+  }
+}

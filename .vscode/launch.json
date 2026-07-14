@@ -1,0 +1,20 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MTS",
+            "request": "launch",
+            "mainClass": "com.evacipated.cardcrawl.modthespire.Loader",
+            "classPaths": [
+                "F:/SteamLibrary/steamapps/workshop/content/646570/1605060445/ModTheSpire.jar"
+            ],
+            "cwd": "F:/SteamLibrary/steamapps/common/SlayTheSpire",
+            "vmArgs": "-Xss8m",
+            "args": "--mods basemod,stslib,mizuki"
+        }
+    ]
+}

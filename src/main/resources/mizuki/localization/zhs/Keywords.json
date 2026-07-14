@@ -1,0 +1,83 @@
+[
+  {
+    "ID": "NervousImpairmentKeyword",
+    "PROPER_NAME": "神经损伤",
+    "NAMES": [
+      "神经损伤"
+    ],
+    "DESCRIPTION": "达到 #b10 层后爆发并清零，获得 #b1 层 #y癫狂 。 NL 被 #y眩晕 的目标不会累积神经损伤。"
+  },
+  {
+    "ID": "FrenzyKeyword",
+    "PROPER_NAME": "癫狂",
+    "NAMES": [
+      "癫狂"
+    ],
+    "DESCRIPTION": "每获得 #b1 层，损失为 #y癫狂 当前层数 #b10 倍的生命。 NL 怪物首次获得 #y癫狂 时被 #y眩晕 。"
+  },
+  {
+    "ID": "StunnedKeyword",
+    "PROPER_NAME": "眩晕",
+    "NAMES": [
+      "眩晕",
+      "击晕"
+    ],
+    "DESCRIPTION": "无法行动 ，不会受到 #y神经损伤 。"
+  },
+  {
+    "ID": "InflictNervousImpairmentKeyword",
+    "PROPER_NAME": "腐化",
+    "NAMES": [
+      "腐化"
+    ],
+    "DESCRIPTION": "攻击时，对目标造成正比于 #y攻击伤害 和 #y腐化 层数 的 #y神经损伤 。 每回合减少 #b1 层"
+  },
+  {
+    "ID": "AwakenKeyword",
+    "PROPER_NAME": "觉醒",
+    "NAMES": [
+      "觉醒"
+    ],
+    "DESCRIPTION": "每次打出攻击牌时消耗一层，使攻击牌造成 #b2 倍伤害和 #b2 点额外伤害。"
+  },
+  {
+    "ID": "CountertransferenceKeyword",
+    "PROPER_NAME": "反移情",
+    "NAMES": [
+      "反移情"
+    ],
+    "DESCRIPTION": "死亡时，根据层数回复你的生命值。"
+  },
+  {
+    "ID": "ConstrictedKeyword",
+    "PROPER_NAME": "缠绕",
+    "NAMES": [
+      "缠绕"
+    ],
+    "DESCRIPTION": "在回合结束时，受到等同于层数的伤害。"
+  },
+  {
+    "ID": "SlowKeyword",
+    "PROPER_NAME": "缓慢",
+    "NAMES": [
+      "缓慢"
+    ],
+    "DESCRIPTION": "你在这个回合每打出一张卡牌，持有该效果的目标 从 #y攻击 受到的伤害增加 #b10% 。"
+  },
+  {
+    "ID": "PlatedArmorKeyword",
+    "PROPER_NAME": "多层护甲",
+    "NAMES": [
+      "多层护甲"
+    ],
+    "DESCRIPTION": "在回合结束时获得 #y格挡 。受到攻击伤害而失去生命时， #y多层护甲 的层数将会减少 #b1 。"
+  },
+  {
+    "ID": "HopeKeyword",
+    "PROPER_NAME": "希望",
+    "NAMES": [
+      "希望"
+    ],
+    "DESCRIPTION": "可积累的资源。部分卡牌可以消耗、转化或翻倍 希望 ，以触发额外效果。"
+  }
+]

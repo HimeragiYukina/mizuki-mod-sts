@@ -1,0 +1,150 @@
+{
+  "${modID}:ReturnToNestPower": {
+    "NAME": "Return to the Nest",
+    "DESCRIPTIONS": [
+      "At the end of your turn, apply #b",
+      " #yNervous #yImpairment to ALL enemies."
+    ]
+  },
+  "${modID}:TranquilEraPower": {
+    "NAME": "Age of the Silence",
+    "DESCRIPTIONS": [
+      "At the start of each turn, gain #b",
+      " #yHope ."
+    ]
+  },
+  "${modID}:ExaltationPower": {
+    "NAME": "Exaltation",
+    "DESCRIPTIONS": [
+      "At the start of each turn, gain #b",
+      " #yStrength and #b",
+      " #yNervous #yImpairment ."
+    ]
+  },
+  "${modID}:NervousImpairmentPower": {
+    "NAME": "Nervous Impairment",
+    "DESCRIPTIONS": [
+      "Upon reaching #b10 stacks, it detonates and resets to 0, gaining #b1 #yFrenzy . NL Cannot accumulate while #yStunned .",
+      " Currently holding #b",
+      " stacks."
+    ]
+  },
+  "${modID}:FrenzyPower": {
+    "NAME": "Frenzy",
+    "DESCRIPTIONS": [
+      "Whenever a stack is gained, lose HP equal to #b10 times its current stacks. NL A monster is #yStunned the first time it gains Frenzy."
+    ]
+  },
+  "${modID}:InflictNervousImpairmentPower": {
+    "NAME": "Corruption",
+    "DESCRIPTIONS": [
+      "When attacking, inflicts #yNervous #yImpairment equal to #b",
+      " x the #yattack #ydamage . Decreases by #b1 each turn."
+    ]
+  },
+  "${modID}:AwakenPower": {
+    "NAME": "Awakening",
+    "DESCRIPTIONS": [
+      "Each time you play an Attack, consume 1 stack: it deals #b2 x damage plus #b2 extra damage. Currently holding #b%d stacks."
+    ]
+  },
+  "${modID}:CountertransferencePower": {
+    "NAME": "Countertransference",
+    "DESCRIPTIONS": [
+      "On death, heals you for #b",
+      "% of your Max HP."
+    ]
+  },
+  "${modID}:HopePower": {
+    "NAME": "Hope",
+    "DESCRIPTIONS": [
+      "An accumulating resource. Some cards consume, convert, or double your Hope to trigger additional effects."
+    ]
+  },
+  "${modID}:IncreaseMaxHealthPower": {
+    "NAME": "Assimilation",
+    "DESCRIPTIONS": [
+      "Upon victory, gain #b",
+      " Max HP."
+    ]
+  },
+  "${modID}:GainEnergyPower": {
+    "NAME": "Standardization-Beta",
+    "DESCRIPTIONS": [
+      "At the start of your turn, gain "
+    ]
+  },
+  "${modID}:IntoxicationPower": {
+    "NAME": "Intoxication",
+    "DESCRIPTIONS": [
+      "Whenever you gain #yNervous #yImpairment , draw #b",
+      " cards."
+    ]
+  },
+  "${modID}:MegaEvolutionPower": {
+    "NAME": "Mega Evolution",
+    "DESCRIPTIONS": [
+      "Whenever you gain #yNervous #yImpairment , gain [E] ."
+    ]
+  },
+  "${modID}:PriceOfPeacePower": {
+    "NAME": "Price of Peace",
+    "DESCRIPTIONS": [
+      "Whenever you play a card, apply #b",
+      " #yNervous #yImpairment to ALL enemies. At the start of your turn, lose #b",
+      " [E] ."
+    ]
+  },
+  "${modID}:GlowingJellyfishPower": {
+    "NAME": "Glowing Jellyfish",
+    "DESCRIPTIONS": [
+      "This turn, whenever you play a card, apply #b",
+      " #yNervous #yImpairment to ALL enemies."
+    ]
+  },
+  "${modID}:LighthousePower": {
+    "NAME": "Lighthouse",
+    "DESCRIPTIONS": [
+      "At the start of each turn, lose #b",
+      " #yNervous #yImpairment ."
+    ]
+  },
+  "${modID}:OriginiumsPower": {
+    "NAME": "Originium Crystallization",
+    "DESCRIPTIONS": [
+      "Your damage is doubled. NL At the end of your turn, lose #b3 HP."
+    ]
+  },
+  "${modID}:ChildhoodsEndPower": {
+    "NAME": "Childhood's End",
+    "DESCRIPTIONS": [
+      "ALL damage you take is halved."
+    ]
+  },
+  "${modID}:DeterminationPower": {
+    "NAME": "Determination",
+    "DESCRIPTIONS": [
+      "At the start of your turn, gain #b",
+      " #yRegen . At the end of your turn, lose #b1 #yHope and ALL #yBlock ."
+    ]
+  },
+  "${modID}:EndlessLifePower": {
+    "NAME": "Endless Life",
+    "DESCRIPTIONS": [
+      "Whenever you gain #yRegen , gain 1 #yHope ."
+    ]
+  },
+  "${modID}:FocusDisorderPower": {
+    "NAME": "Focus Disorder",
+    "DESCRIPTIONS": [
+      "At the start of each turn, automatically play the first #ySkill you draw."
+    ]
+  },
+  "${modID}:UrsusRoarPower": {
+    "NAME": "Ursus Roar",
+    "DESCRIPTIONS": [
+      "For the next #b",
+      " turns, ALL enemies temporarily lose #b3 #yStrength and #b3 #yDexterity at the start of the turn."
+    ]
+  }
+}

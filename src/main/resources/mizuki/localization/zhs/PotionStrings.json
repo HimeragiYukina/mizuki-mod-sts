@@ -1,0 +1,38 @@
+{
+  "${modID}:NervousImpairmentPotion": {
+    "NAME": "神经损伤试剂",
+    "DESCRIPTIONS": [
+      "造成 #b",
+      " 层 #y神经损伤 。"
+    ]
+  },
+  "${modID}:FirstAidKitPotion": {
+    "NAME": "急救药箱",
+    "DESCRIPTIONS": [
+      "你的最大生命值增加 #b",
+      " % 。"
+    ]
+  },
+  "${modID}:HopePotion": {
+    "NAME": "希望试剂",
+    "DESCRIPTIONS": [
+      "获得 #b",
+      " 点 #y希望 。"
+    ]
+  },
+  "${modID}:RegenPotion": {
+    "NAME": "生机试剂",
+    "DESCRIPTIONS": [
+      "获得 #b",
+      " 层 再生 ，并获得 #b",
+      " 点 #y希望 。"
+    ]
+  },
+  "${modID}:DeepBlueTidePotion": {
+    "NAME": "深蓝之潮",
+    "DESCRIPTIONS": [
+      "对所有敌人施加 #b",
+      " 层 #y神经损伤 。"
+    ]
+  }
+}
