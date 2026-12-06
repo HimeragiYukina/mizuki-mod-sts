@@ -234,7 +234,7 @@
   },
   "${modID}:FocusDisorder": {
     "NAME": "专注失调",
-    "DESCRIPTION": "每回合自动打出抽到的第一张 技能 牌。"
+    "DESCRIPTION": "每回合自动打出抽到的第一张技能牌，正常扣除其能量费用；能量不足时仍会打出。"
   },
   "${modID}:Invitation": {
     "NAME": "邀约",

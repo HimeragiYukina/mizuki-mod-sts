@@ -234,7 +234,7 @@
   },
   "${modID}:FocusDisorder": {
     "NAME": "Focus Disorder",
-    "DESCRIPTION": "At the start of each turn, automatically play the first Skill you draw."
+    "DESCRIPTION": "Each turn, automatically play the first Skill you draw. Pay its normal energy cost; it still plays if you have insufficient energy."
   },
   "${modID}:Invitation": {
     "NAME": "Invitation",

@@ -137,7 +137,7 @@
   "${modID}:FocusDisorderPower": {
     "NAME": "Focus Disorder",
     "DESCRIPTIONS": [
-      "At the start of each turn, automatically play the first #ySkill you draw."
+      "Each turn, automatically play the first Skill you draw. Pay its normal energy cost; it still plays if you have insufficient energy."
     ]
   },
   "${modID}:UrsusRoarPower": {
