@@ -43,6 +43,22 @@ public class MizukiCharacter extends CustomPlayer {
     //In-game images
     private static final String SHOULDER_1 = characterPath("shoulder.png"); //Shoulder 1 and 2 are used at rest sites.
     private static final String SHOULDER_2 = characterPath("shoulder2.png");
+    // CustomEnergyOrb falls back to Ironclad's yellow orb when its textures are null.
+    // Keep the combat energy panel blue, including its empty state and recharge flash.
+    private static final String[] ENERGY_ORB_LAYERS = {
+            "images/ui/topPanel/blue/1.png",
+            "images/ui/topPanel/blue/2.png",
+            "images/ui/topPanel/blue/3.png",
+            "images/ui/topPanel/blue/4.png",
+            "images/ui/topPanel/blue/5.png",
+            "images/ui/topPanel/blue/border.png",
+            "images/ui/topPanel/blue/1d.png",
+            "images/ui/topPanel/blue/2d.png",
+            "images/ui/topPanel/blue/3d.png",
+            "images/ui/topPanel/blue/4d.png",
+            "images/ui/topPanel/blue/5d.png"
+    };
+    private static final String ENERGY_ORB_VFX = "images/ui/topPanel/energyBlueVFX.png";
     private final Color cardRenderColor = Color.LIGHT_GRAY.cpy(); //Used for some vfx on moving cards (sometimes) (maybe)
     private final Color cardTrailColor = Color.LIGHT_GRAY.cpy(); //Used for card trail vfx during gameplay.
     private final Color slashAttackColor = Color.LIGHT_GRAY.cpy(); //Used for a screen tint effect when you attack the heart.
@@ -52,7 +68,7 @@ public class MizukiCharacter extends CustomPlayer {
 
     public MizukiCharacter() {
         super(getNames()[0], Meta.MIZUKI_CHARACTER,
-                new CustomEnergyOrb(null, null, null), //Energy Orb
+                new CustomEnergyOrb(ENERGY_ORB_LAYERS, ENERGY_ORB_VFX, new float[]{0f, 40f, -40f, 20f, -20f}),
                 new SpineAnimation(characterPath("animation/battle_front/char_437_mizuki.atlas"),
                         characterPath("animation/battle_front/char_437_mizuki.json"), 1.0f)); // Spine Animation
         //new SpriterAnimation(characterPath("animation/default.scml"))); //Animation
