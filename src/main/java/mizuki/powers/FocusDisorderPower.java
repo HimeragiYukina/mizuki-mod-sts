@@ -1,6 +1,6 @@
 package mizuki.powers;
 
-import com.evacipated.cardcrawl.mod.stslib.actions.common.AutoplayCardAction;
+import mizuki.actions.FocusDisorderPlayAction;
 import com.megacrit.cardcrawl.cards.AbstractCard;
 import com.megacrit.cardcrawl.core.AbstractCreature;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
@@ -28,7 +28,7 @@ public class FocusDisorderPower extends BasePower {
         if (autoPlayedThisTurn) return;
         if (card.type != AbstractCard.CardType.SKILL) return;
         autoPlayedThisTurn = true;
-        addToBot(new AutoplayCardAction(card, AbstractDungeon.player.hand));
+        addToBot(new FocusDisorderPlayAction(card));
     }
 
     @Override

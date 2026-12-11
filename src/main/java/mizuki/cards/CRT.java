@@ -1,6 +1,7 @@
 package mizuki.cards;
 
-import com.megacrit.cardcrawl.actions.utility.NewQueueCardAction;
+import mizuki.actions.ReplayCardAction;
+import mizuki.util.CardTargeting;
 import com.megacrit.cardcrawl.cards.AbstractCard;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
@@ -45,8 +46,7 @@ public class CRT extends BaseCard {
         if (last == null) return;
         AbstractCard copy = last.makeStatEquivalentCopy();
         copy.purgeOnUse = true;
-        // randomTarget=true so replayed ENEMY-target cards pick a target instead of
-        // fizzling on a null monster.
-        addToBot(new NewQueueCardAction(copy, true, true, true));
+        // Preserve the source card's actual target, then revalidate at dequeue time.
+        addToBot(new ReplayCardAction(copy, CardTargeting.lastTarget(last)));
     }
 }
