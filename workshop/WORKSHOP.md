@@ -10,6 +10,8 @@ Copy the section you need into the Workshop item description when publishing.
 
 来自《明日方舟》的干员 **水月**，作为可选角色加入《杀戮尖塔》！以集成战略「水月与深蓝之树」为主题：卡牌、遗物与藏品均取材于深蓝之树的世界观。
 
+[查看水月模组专题页面 ↗](https://himeragiyukina.github.io/#/mods)
+
 #### 角色特色
 
 - **神经损伤**：水月的标志性机制。对敌人（或自己）累积神经损伤，达到 **10 层后爆发并清零**，使目标获得 1 层 **癫狂**。
@@ -52,6 +54,8 @@ Copy the section you need into the Workshop item description when publishing.
 ### Mizuki - Slay the Spire Character Mod
 
 **Mizuki**, the operator from *Arknights*, joins *Slay the Spire* as a playable character! Themed around the Integrated Strategies expedition *Mizuki & Caerula Arbor*: cards, relics, and collectibles all draw from the world of the Deep-Blue Tree.
+
+[Visit the Mizuki Mod Showcase ↗](https://himeragiyukina.github.io/#/mods)
 
 #### Playstyle
 
@@ -98,6 +102,8 @@ The Steam Workshop description field uses BBCode, not Markdown. Copy everything 
 [h1]水月 - 杀戮尖塔角色模组[/h1]
 来自《明日方舟》的干员 [b]水月[/b]，作为可选角色加入《杀戮尖塔》！以集成战略「水月与深蓝之树」为主题：卡牌、遗物与藏品均取材于深蓝之树的世界观。
 
+[url=https://himeragiyukina.github.io/#/mods]查看水月模组专题页面 ↗[/url]
+
 [h2]角色特色[/h2]
 [list]
 [*][b]神经损伤[/b]：水月的标志性机制。对敌人（或自己）累积神经损伤，达到 [b]10 层后爆发并清零[/b]，使目标获得 1 层 [b]癫狂[/b]。
@@ -138,6 +144,8 @@ The Steam Workshop description field uses BBCode, not Markdown. Copy everything 
 
 [h1]Mizuki - Slay the Spire Character Mod[/h1]
 [b]Mizuki[/b], the operator from [i]Arknights[/i], joins [i]Slay the Spire[/i] as a playable character! Themed around the Integrated Strategies expedition [i]Mizuki & Caerula Arbor[/i]: cards, relics, and collectibles all draw from the world of the Deep-Blue Tree.
+
+[url=https://himeragiyukina.github.io/#/mods]Visit the Mizuki Mod Showcase ↗[/url]
 
 [h2]Playstyle[/h2]
 [list]

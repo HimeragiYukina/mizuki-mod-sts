@@ -1,4 +1,7 @@
 # Mizuki Mod - Slay the Spire
+
+[Mod Showcase](https://himeragiyukina.github.io/#/mods) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3764504027) · [Report an Issue](https://github.com/HimeragiYukina/mizuki-mod-sts/issues)
+
 Character mod of Mizuki from Arknights for the card game [Slay the Spire](https://store.steampowered.com/app/646570/Slay_the_Spire/).
 - Arknights official website: [[English](https://www.arknights.global/)] [[Chinese](https://ak.hypergryph.com/)]
 - Wiki page of Mizuki from Arknights: [[English](https://arknights.wiki.gg/wiki/Mizuki)] [[Chinese](https://prts.wiki/w/%E6%B0%B4%E6%9C%88)]
