@@ -10,7 +10,7 @@ Copy the section you need into the Workshop item description when publishing.
 
 来自《明日方舟》的干员 **水月**，作为可选角色加入《杀戮尖塔》！以集成战略「水月与深蓝之树」为主题：卡牌、遗物与藏品均取材于深蓝之树的世界观。
 
-[查看水月模组专题页面 ↗](https://himeragiyukina.github.io/#/mods)
+[项目主页](https://himeragiyukina.github.io/#/mods/mizuki)
 
 #### 角色特色
 
@@ -55,7 +55,7 @@ Copy the section you need into the Workshop item description when publishing.
 
 **Mizuki**, the operator from *Arknights*, joins *Slay the Spire* as a playable character! Themed around the Integrated Strategies expedition *Mizuki & Caerula Arbor*: cards, relics, and collectibles all draw from the world of the Deep-Blue Tree.
 
-[Visit the Mizuki Mod Showcase ↗](https://himeragiyukina.github.io/#/mods)
+[Project Page](https://himeragiyukina.github.io/#/mods/mizuki)
 
 #### Playstyle
 
@@ -102,7 +102,7 @@ The Steam Workshop description field uses BBCode, not Markdown. Copy everything 
 [h1]水月 - 杀戮尖塔角色模组[/h1]
 来自《明日方舟》的干员 [b]水月[/b]，作为可选角色加入《杀戮尖塔》！以集成战略「水月与深蓝之树」为主题：卡牌、遗物与藏品均取材于深蓝之树的世界观。
 
-[url=https://himeragiyukina.github.io/#/mods]查看水月模组专题页面 ↗[/url]
+[url=https://himeragiyukina.github.io/#/mods/mizuki]项目主页[/url]
 
 [h2]角色特色[/h2]
 [list]
@@ -145,7 +145,7 @@ The Steam Workshop description field uses BBCode, not Markdown. Copy everything 
 [h1]Mizuki - Slay the Spire Character Mod[/h1]
 [b]Mizuki[/b], the operator from [i]Arknights[/i], joins [i]Slay the Spire[/i] as a playable character! Themed around the Integrated Strategies expedition [i]Mizuki & Caerula Arbor[/i]: cards, relics, and collectibles all draw from the world of the Deep-Blue Tree.
 
-[url=https://himeragiyukina.github.io/#/mods]Visit the Mizuki Mod Showcase ↗[/url]
+[url=https://himeragiyukina.github.io/#/mods/mizuki]Project Page[/url]
 
 [h2]Playstyle[/h2]
 [list]
